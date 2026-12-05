@@ -1,5 +1,5 @@
 {
-  "serviceId": "service_mds319s",
-  "templateId": "template_378g30p",
-  "publicKey": "xwVS4lgnVJqC3n86Q"
+  "serviceId": "service_6tuni16",
+  "templateId": "template_jru6e5c",
+  "publicKey": "_NQvN2DeambUfFHR5"
 }
