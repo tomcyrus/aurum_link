@@ -1,1 +1,5 @@
-https://d6fc-102-88-109-75.ngrok-free.app
+{
+  "serviceId": "service_mds319s",
+  "templateId": "template_378g30p",
+  "publicKey": "xwVS4lgnVJqC3n86Q"
+}
